@@ -1,0 +1,60 @@
+.title {
+  font-family: 'Fredoka', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+}
+
+.extractingStack {
+  margin-top: 80px;
+}
+
+.extractingText {
+  font-family: 'Fredoka', Arial, sans-serif;
+  font-weight: 500;
+}
+
+.progressBar {
+  width: 240px;
+  background: #eee;
+}
+
+.resultGroup {
+  width: 100%;
+  margin-top: 24px;
+}
+
+.imagePaper {
+  width: 320px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.receiptImage {
+  margin-bottom: 8px;
+}
+
+.receiptImageLabel {
+  font-family: 'Fredoka', Arial, sans-serif;
+  font-weight: 600;
+}
+
+.detailsPaper {
+  width: 340px;
+  max-width: 100%;
+}
+
+.vendorName {
+  font-family: 'Fredoka', Arial, sans-serif;
+}
+
+.itemGroup {
+  min-height: 32px;
+}
+
+.totalLabel {
+  font-family: 'Fredoka', Arial, sans-serif;
+  font-weight: 700;
+}
